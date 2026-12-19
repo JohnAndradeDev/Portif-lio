@@ -1,0 +1,275 @@
+.containerProj {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+
+  padding: 4rem 1rem;
+}
+
+.contentProj {
+  width: min(1100px, 100%);
+
+  padding: 2.5rem;
+
+  background-color: var(--Roxo-div);
+  background-image: url("https://www.transparenttextures.com/patterns/crissxcross.png");
+
+  border-radius: 20px;
+
+  box-sizing: border-box;
+}
+
+.containerCards {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 2rem;
+}
+
+.projectCard {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  background: rgba(0, 0, 0, 0.15);
+
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+
+  border: 2px solid transparent;
+}
+
+.projectCard:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(0, 255, 245, 0.5);
+
+  box-shadow:
+    0 20px 60px rgba(255, 0, 110, 0.2),
+    0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.projectImg {
+  display: block;
+
+  width: calc(100% - 2rem);
+  height: 200px;
+
+  margin-top: 1rem;
+
+  object-fit: cover;
+
+  border-radius: 15px;
+
+  opacity: 0.8;
+
+  filter: grayscale(50%);
+
+  transition:
+    filter 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.projectCard:hover .projectImg {
+  opacity: 1;
+
+  filter: grayscale(0%);
+}
+
+.projectContent {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 1rem;
+
+  padding: 1rem 1.5rem 1.5rem;
+
+  box-sizing: border-box;
+}
+
+.projectContent > h3 {
+  margin: 0;
+
+  text-align: center;
+
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+
+  text-shadow: 5px 5px 25px black;
+}
+
+.projectContent > p {
+  margin: 0;
+
+  text-align: center;
+
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  font-weight: 400;
+
+  text-shadow: 5px 5px 25px black;
+}
+
+/* Detalhes do projeto (Nexus): o <p> fica dentro de uma div, então ".projectContent > p" não pega */
+.projectDetails {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.6rem;
+}
+
+.projectDetails p {
+  margin: 0;
+
+  text-align: center;
+
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  font-weight: 400;
+
+  text-shadow: 5px 5px 25px black;
+}
+
+/* Aviso do servidor de demo */
+.projectContent > p.demoNote {
+  color: #00a8a0;
+
+  font-size: 0.8rem;
+}
+
+.projectLinks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 1rem;
+
+  margin-top: 0.5rem;
+}
+
+.projectLinks > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 0.5rem;
+
+  padding: 0.6rem 1.2rem;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 8px;
+
+  color: var(--Branco-letra);
+
+  text-decoration: none;
+
+  font-size: 0.875rem;
+
+  transition: all 0.3s ease;
+}
+
+.projectLinks > a:hover {
+  background: rgba(255, 255, 255, 0.1);
+
+  border-color: var(--Ciano-letra);
+
+  color: var(--Ciano-letra);
+
+  transform: translateY(-2px);
+}
+
+.projectLinks svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* Responsibilidade TABLET */
+
+@media (max-width: 800px) {
+  .contentProj {
+    padding: 2rem 1.5rem;
+  }
+
+  .containerCards {
+    grid-template-columns: 1fr;
+
+    max-width: 550px;
+
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .containerProj {
+    padding: 3rem 0.75rem;
+  }
+
+  .contentProj {
+    padding: 1.5rem 1rem;
+
+    border-radius: 15px;
+  }
+
+  .containerCards {
+    gap: 1.5rem;
+  }
+
+  .projectImg {
+    width: calc(100% - 1.5rem);
+
+    height: 160px;
+  }
+
+  .projectContent {
+    padding: 1rem;
+  }
+
+  .projectContent > h3 {
+    font-size: 1.2rem;
+  }
+
+  .projectContent > p {
+    font-size: 0.8rem;
+  }
+
+  .projectDetails p {
+    font-size: 0.78rem;
+  }
+
+  .projectLinks {
+    gap: 0.75rem;
+  }
+
+  .projectLinks > a {
+    padding: 0.55rem 0.9rem;
+
+    font-size: 0.8rem;
+  }
+}

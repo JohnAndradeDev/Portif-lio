@@ -1,0 +1,185 @@
+.containerHab {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+
+  padding: 4rem 1rem;
+
+  box-sizing: border-box;
+}
+
+.contentHab {
+  width: min(1100px, 100%);
+
+  padding: 2.5rem;
+
+  background-color: var(--Roxo-div);
+  background-image: url("https://www.transparenttextures.com/patterns/crissxcross.png");
+
+  border-radius: 20px;
+
+  box-sizing: border-box;
+}
+
+.containerSkills {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 1.5rem;
+}
+
+.skillCard {
+  width: 100%;
+  min-height: 200px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  padding: 1.5rem;
+
+  box-sizing: border-box;
+
+  background-color: var(--Roxo-fundo);
+  background-image: url("https://www.transparenttextures.com/patterns/subtle-zebra-3d.png");
+
+  border: 2px solid transparent;
+  border-radius: 20px;
+
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.skillCard:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(0, 255, 245, 0.5);
+
+  box-shadow:
+    0 15px 40px rgba(0, 255, 245, 0.12),
+    5px 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.skillTitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 0.7rem;
+
+  margin-bottom: 1.5rem;
+}
+
+.skillTitle svg {
+  width: 25px;
+  height: 25px;
+
+  color: var(--Ciano-letra);
+
+  filter: drop-shadow(0 0 5px var(--Ciano-sombra));
+}
+
+.skillTitle h3 {
+  margin: 0;
+
+  text-align: center;
+
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+
+  text-shadow: 5px 5px 25px black;
+}
+
+.skillTags {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 0.7rem;
+
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 0.45rem 0.75rem;
+
+  border: 1px solid rgba(0, 0, 0, 0.6);
+
+  border-radius: 10px;
+
+  background-color: rgba(0, 0, 0, 0.15);
+
+  color: var(--Ciano-letra);
+
+  font-size: 0.95rem;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.tag:hover {
+  border-color: var(--Ciano-letra);
+
+  box-shadow: 0 0 10px var(--Ciano-sombra);
+
+  transform: translateY(-2px);
+
+  cursor: default;
+}
+
+@media (max-width: 900px) {
+  .contentHab {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .containerHab {
+    padding: 3rem 0.75rem;
+  }
+
+  .contentHab {
+    padding: 1.5rem 1rem;
+
+    border-radius: 15px;
+  }
+
+  .containerSkills {
+    grid-template-columns: 1fr;
+
+    gap: 1.25rem;
+  }
+
+  .skillCard {
+    min-height: 180px;
+
+    padding: 1.25rem;
+  }
+
+  .skillTitle h3 {
+    font-size: 1.1rem;
+  }
+
+  .skillTitle svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .tag {
+    font-size: 0.85rem;
+
+    padding: 0.4rem 0.65rem;
+  }
+}

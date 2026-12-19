@@ -1,34 +1,36 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfólio | Johnatan Andrade</title>
+    <meta
+      name="description"
+      content="Portfólio de Johnatan Andrade, estudante de Engenharia da Computação e desenvolvedor full-stack com foco em back-end."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-<head>
-  <meta charset="UTF-8">
-  <title>Portifólio Johnatan</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfólio de Johnatan Andrade, estudante de Engenharia da Computação e desenvolvedor back-end.">
+    <!-- Open Graph: preview do link no LinkedIn, WhatsApp etc. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Portfólio | Johnatan Andrade" />
+    <meta
+      property="og:description"
+      content="Estudante de Engenharia da Computação e desenvolvedor full-stack com foco em back-end. Veja meus projetos."
+    />
+    <!-- Quando souber a URL final do site, adicione:
+    <meta property="og:image" content="https://SEU-SITE/images/foto_eu.webp" /> -->
 
-  <!-- Importei o react e o react-dom, além do compilador babel -->
-  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <!-- Fontes (só as duas que o site usa) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Orbitron:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-  <!-- Aqui foi os icons do Header -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <!-- Aqui as fontes do google  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount:wght@100..900&family=Caveat&family=Fjalla+One&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Luckiest+Guy&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
-
-
-  <!-- Meus css  -->
-  <link href="styles.css" rel="stylesheet">
-</head>
-
-<body>
-  <div id="root"></div>
-  <script type="text/babel" src="index.js"></script>
-</body>
-
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

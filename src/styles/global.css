@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* O tamanho sera definido pelo height e width, o padding e border não vão aumentar o tamanho da caixa; */
+}
+
+/* Variaveis das cores do meu projeto */
+:root {
+  --Roxo-fundo: #15061f;
+  --Branco-letra: #ffffff;
+  --Ciano-letra: #00fff5;
+  --Ciano-sombra: rgba(0, 255, 245, 0.4);
+  --Roxo-div: #280b3d;
+}
+
+body {
+  background-color: var(--Roxo-fundo);
+  background-image: url("https://www.transparenttextures.com/patterns/inspiration-geometry.png");
+  color: var(--Branco-letra);
+  overflow-x: hidden; /* Caso o conteudo de uma div estore para fora, ele será escondido. */
+}
+
+section {
+  margin: 4rem 0;
+  scroll-margin-top: 120px;
+}
+
+/* Título padrão das seções (Sobre, Habilidades, Projetos) */
+.sectionTitle {
+  margin: 0 0 2.5rem;
+
+  text-align: center;
+
+  font-family: "Luckiest Guy", cursive;
+  font-size: 2.5rem;
+  font-weight: 400;
+  font-style: normal;
+
+  text-shadow: 5px 5px 25px black;
+}
+
+@media (max-width: 600px) {
+  .sectionTitle {
+    font-size: 2rem;
+
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .sectionTitle {
+    font-size: 1.8rem;
+  }
+}
